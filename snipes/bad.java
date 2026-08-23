@@ -1,4 +1,3 @@
-package snipes;
 /**
  * Beispiel miserabel lesbarer Code
  */

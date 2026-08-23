@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "FactorialMemoization",
+            "request": "launch",
+            "mainClass": "FactorialMemoization",
+            "projectName": "src_665fc367"
+        },
+        {
+            "type": "java",
             "name": "Main",
             "request": "launch",
             "mainClass": "snipes.Main",

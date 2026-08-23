@@ -1,4 +1,3 @@
-package snipes;
 /**
  * Beispiel für ein DesignPattern, Typ Factory, Memoization
  * java.base/util/HashMap

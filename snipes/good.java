@@ -1,4 +1,3 @@
-package snipes;
 /**
  * Beispiel gut lesbarer Code, mit Dokumentation und sinnvollen Namen
  */
