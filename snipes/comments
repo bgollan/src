@@ -1,0 +1,49 @@
+#######################
+Kommentare in Java erhöhen die Lesbarkeit des Codes und werden vom Compiler ignoriert. 
+Es gibt drei Arten: 
+- Einzeilige Kommentare (// ...), 
+- mehrzeilige Blockkommentare (/* ... */) und 
+- Javadoc-Dokumentationskommentare (/** ... */). 
+Sie dienen zur Erläuterung der Logik oder zum temporären Deaktivieren von Code. 
+
+Hier ist eine Übersicht der Kommentararten in Java:
+Einzeilige Kommentare (//): Alles nach // bis zum Zeilenende wird ignoriert.
+
+    java
+// Dies ist ein einzeiliger Kommentar
+int x = 10; // Kommentar am Ende einer Zeile
+
+Mehrzeilige Kommentare (/* ... */): Der Kommentar beginnt mit /* und endet mit */.
+
+java
+/*
+   Dies ist ein
+   mehrzeiliger Kommentar
+*/
+
+Dokumentationskommentare (/** ... */): 
+Diese speziellen Kommentare werden verwendet, um Klassen, Methoden oder Felder 
+zu beschreiben. Sie können mit dem Tool javadoc in eine HTML-Dokumentation umgewandelt 
+werden.
+
+java
+/**
+ * Dies ist ein Javadoc-Kommentar.
+ * Er beschreibt die Funktion der Klasse oder Methode.
+ * @param args Parameter für die Main-Methode
+ */
+ 
+
+Wichtige Tags in Javadoc:
+@author: Autor der Klasse.
+@param: Beschreibung eines Methodenparameters.
+@return: Beschreibung des Rückgabewerts. 
+
+
+Wichtige Hinweise:
+Schachtelung: Mehrzeilige Kommentare können nicht ineinander verschachtelt werden, 
+aber ein einzeiliger Kommentar kann in einem mehrzeiligen Kommentar stehen.
+
+Best Practice: Javadoc-Kommentare sollten vor Klassen, Schnittstellen und 
+öffentlichen Methoden stehen. 
+

@@ -1,0 +1,41 @@
+## Principles
+
+- **Readability**: Code should be clear and easy to understand
+- **Maintainability**: Follow consistent patterns and conventions
+- **Testability**: Write code that can be easily tested
+- **Performance**: Optimize without sacrificing clarity
+- **Documentation**: Include comments for complex logic
+
+## Best Practices
+
+### Naming
+- Use descriptive, intent-revealing names
+- Avoid abbreviations unless widely recognized
+- Use camelCase for variables/functions, PascalCase for classes
+
+### Functions
+- Keep functions small and focused (single responsibility)
+- Use meaningful parameter names
+- Return early to reduce nesting
+
+### Comments
+- Explain *why*, not *what*
+- Keep comments up-to-date with code changes
+- Avoid obvious comments
+
+### DRY (Don't Repeat Yourself)
+- Extract common patterns into reusable functions
+- Use modules and libraries effectively
+
+### Error Handling
+- Handle errors explicitly
+- Use meaningful error messages
+- Fail fast with clear exceptions
+public class good 
+{
+    private static final String MESSAGE = "Hello World";
+    public static void main(String[] programArguments)
+    {
+System.out.println(MESSAGE);
+}
+}

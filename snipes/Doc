@@ -1,0 +1,16 @@
+### Zusammenfassung des Java-Codes im Verzeichnis snipes
+
+Im aktuellen Verzeichnis (`src/snipes/`) befinden sich vier Java-Dateien, die Beispiele für verschiedene Programmierstile und Konzepte darstellen. Hier eine kurze Übersicht pro Datei:
+
+- **menu.java**: Ein einfaches Konsolen-Menüprogramm mit drei Optionen: Begrüßung mit Namen, Berechnung einer summierenden Funktion (via `FactorialMemoization`) und Programmende. Verwendet Scanner für Eingaben und ANSI-Codes zum Bildschirm löschen. Enthält grundlegende Fehlerbehandlung für Eingaben.
+
+- **good.java**: Ein gut strukturiertes Beispiel für lesbaren Code. Gibt "Hello World" aus, mit Konstanten, klaren Methoden und Javadoc-Kommentaren. Demonstriert Best Practices wie benannte Konstanten und Dokumentation.
+
+- **FactorialMemoization.java**: Implementiert eine rekursive Summenfunktion (0 bis n) mit Memoization-Pattern (zwischenspeicherung in einer HashMap). Nicht die echte Fakultät, sondern eine kumulative Summe. Enthält Javadoc für Klasse und Methode.
+
+- **bad.java**: Ein abschreckendes Beispiel für schlechten Code. Gibt "Hello World" aus, indem ASCII-Werte zusammengesetzt werden, ohne Formatierung oder Kommentare. Zeigt, wie Code unlesbar werden kann.
+
+Zusätzlich liegt die Datei comments vor, die eine Übersicht über Kommentararten in Java (einzeilig, mehrzeilig, Javadoc) und Best Practices enthält.
+
+### Dokumentation
+Die meisten Dateien sind bereits mit Javadoc-Kommentaren versehen (z. B. für Klassen und Methoden). Um HTML-Dokumentation zu generieren, kann `javadoc` verwendet werden – der letzte Befehl (`javadoc comments`) schlug fehl (Exit Code 1), möglicherweise wegen fehlender Java-Dateien im Pfad oder Syntaxfehlern. Empfehlung: Führe `javadoc -d docs *.java` im Verzeichnis aus, um eine `docs/`-Ordner mit HTML zu erstellen. Falls Probleme bestehen, prüfe die Java-Version oder Pfade.

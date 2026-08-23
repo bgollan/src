@@ -1,0 +1,119 @@
+Hier ist der schnellste Weg, um ein Java‑Programm in VS Code zum Laufen zu bringen. 
+
+🚀 1. Java installieren
+Damit VS Code Java ausführen kann, brauchst du das Java Development Kit (JDK).
+
+- Lade ein aktuelles JDK herunter (z. B. von Adoptium oder Oracle).
+- Installiere es ganz normal.
+- Prüfe danach in der Konsole:
+  `bash
+  java -version
+  `
+  Wenn eine Version angezeigt wird, ist alles bereit.
+
+---
+
+🧩 2. VS Code vorbereiten
+Öffne VS Code und installiere folgende Erweiterung:
+
+- Extension: Java Extension Pack  
+  (enthält alles Wichtige: Debugger, IntelliSense, Compiler usw.)
+
+---
+
+📁 3. Dein Java‑Projekt anlegen
+1. Erstelle einen neuen Ordner, z. B. HelloWelt.
+2. Öffne diesen Ordner in VS Code.
+3. Lege eine Datei an: HelloWelt.java
+4. Füge dein Programm ein:
+
+`java
+public class HelloWelt {
+    public static void main(String[] args) {
+        System.out.println("Hello Welt");
+    }
+}
+`
+
+---
+
+▶️ 4. Programm starten
+Du hast zwei einfache Möglichkeiten:
+
+A) Direkt über VS Code
+Wenn VS Code das Programm erkennt, erscheint oben über main ein kleiner Run‑Button.
+
+- Klick auf Run → das Programm startet im Terminal.
+
+B) Über das Terminal
+1. Öffne das Terminal in VS Code (Strg + ö oder Terminal → Neues Terminal).
+2. Kompilieren:
+   `bash
+   javac HelloWelt.java
+   `
+3. Ausführen:
+   `bash
+   java HelloWelt
+   `
+
+Dann sollte in der Konsole stehen:
+
+`
+Hello Welt
+`
+
+---
+
+Klasse Main - unbedingt notwendig?
+
+Kurz gesagt: Nein, du musst keine Klasse namens Main definieren.  
+Aber du brauchst irgendeine Klasse, die eine main‑Methode enthält – sonst kann Java dein Programm nicht starten.
+
+---
+
+🧩 Was Java wirklich braucht
+Java sucht beim Start genau eine Methode:
+
+`java
+public static void main(String[] args)
+`
+
+Diese Methode kann in jeder Klasse stehen. Der Klassenname ist egal, solange:
+
+- die Datei genauso heißt wie die Klasse (z. B. HelloWelt.java)
+- die Klasse public ist
+- die main‑Methode korrekt geschrieben ist
+
+---
+
+✔️ Beispiel ohne Klasse „Main“
+Das hier funktioniert perfekt:
+
+`java
+public class HelloWelt {
+    public static void main(String[] args) {
+        System.out.println("Hello Welt");
+    }
+}
+`
+
+Du brauchst also keine Klasse „Main“, nur eine Klasse mit main.
+
+---
+
+💡 Warum viele Beispiele eine Klasse „Main“ nutzen
+Einfach, weil es übersichtlich ist. Viele Tutorials schreiben:
+
+`java
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello Welt");
+    }
+}
+`
+
+Das ist aber nur Konvention, kein Muss.
+
+---
+
+Wenn du möchtest, zeige ich dir auch, wie du mehrere Klassen in VS Code organisierst oder wie du ein kleines Projekt mit Ordnerstruktur aufbaust.

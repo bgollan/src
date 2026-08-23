@@ -1,0 +1,112 @@
+{
+    // Verwendet IntelliSense zum Ermitteln möglicher Attribute.
+    // Zeigen Sie auf vorhandene Attribute, um die zugehörigen Beschreibungen anzuzeigen.
+    // Weitere Informationen finden Sie unter https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "snipes.Main",
+            "projectName": "src_665fc367"
+        },
+        {
+            "type": "java",
+            "name": "HanoiGraph",
+            "request": "launch",
+            "mainClass": "snipes.HanoiGraph",
+            "projectName": "src_665fc367"
+        },
+        {
+            "type": "java",
+            "name": "HanoiGraph",
+            "request": "launch",
+            "mainClass": "snipes.HanoiGraph",
+            "projectName": "src_de56d7b6"
+        },
+        {
+            "type": "java",
+            "name": "HanoiNew",
+            "request": "launch",
+            "mainClass": "snipes.HanoiNew",
+            "projectName": "src_de56d7b6"
+        },
+        {
+            "type": "java",
+            "name": "Hanoi",
+            "request": "launch",
+            "mainClass": "snipes.Hanoi",
+            "projectName": "src_de56d7b6"
+        },
+        {
+            "type": "java",
+            "name": "bad",
+            "request": "launch",
+            "mainClass": "snipes.bad",
+            "projectName": "src_665fc367"
+        },
+        {
+            "type": "java",
+            "name": "bad",
+            "request": "launch",
+            "mainClass": "snipes.bad",
+            "projectName": "src_de56d7b6"
+        },
+        {
+            "type": "java",
+            "name": "good",
+            "request": "launch",
+            "mainClass": "snipes.good",
+            "projectName": "src_de56d7b6"
+        },
+        {
+            "type": "java",
+            "name": "menu",
+            "request": "launch",
+            "mainClass": "snipes.menu",
+            "projectName": "src_665fc367"
+        },
+        {
+            "type": "java",
+            "name": "FactorialMemoization",
+            "request": "launch",
+            "mainClass": "HRS.FactorialMemoization",
+            "projectName": "src_665fc367"
+        },
+        {
+            "type": "java",
+            "name": "bad",
+            "request": "launch",
+            "mainClass": "bad",
+            "projectName": "src_665fc367"
+        },
+        {
+            "type": "java",
+            "name": "good",
+            "request": "launch",
+            "mainClass": "good",
+            "projectName": "src_665fc367"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "src_665fc367"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "src_de56d7b6"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
