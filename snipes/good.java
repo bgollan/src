@@ -1,4 +1,5 @@
 /**
+ * Update
  * Beispiel gut lesbarer Code, mit Dokumentation und sinnvollen Namen
  */
 public class good 
